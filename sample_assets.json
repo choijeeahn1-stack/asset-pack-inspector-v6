@@ -1,0 +1,6 @@
+[
+  {"id": "A1", "name": "hero.png", "kind": "sprite", "size_kb": 300, "status": "ready"},
+  {"id": "A2", "name": "bgm.wav", "kind": "audio", "size_kb": 512, "status": "ready"},
+  {"id": "A3", "name": "lore.txt", "kind": "text", "size_kb": 120, "status": "draft"},
+  {"id": "A4", "name": "boss.png", "kind": "sprite", "size_kb": 700, "status": "ready"}
+]

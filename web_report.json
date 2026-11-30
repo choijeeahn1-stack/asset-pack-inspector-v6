@@ -1,0 +1,19 @@
+{
+  "target": "web",
+  "included_ids": [
+    "A1",
+    "A2"
+  ],
+  "excluded": [
+    {
+      "id": "A3",
+      "reason": "draft_status"
+    },
+    {
+      "id": "A4",
+      "reason": "exceeds_single_limit"
+    }
+  ],
+  "total_kb": 812,
+  "within_total_limit": true
+}
